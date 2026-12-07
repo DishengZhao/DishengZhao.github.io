@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>赵棣圣 Disheng Zhao · 中国民航大学</title>
+  <meta name="description" content="赵棣圣的个人学术主页。中国民航大学航空工程硕士研究生，研究 eVTOL 飞行动力学、无人自主飞行与航空系统可靠性。Disheng Zhao, Civil Aviation University of China.">
+  <link rel="icon" href="assets/plane.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="airspace.css">
+  <link rel="stylesheet" href="flight-lab.css">
+  <script src="main.js" defer></script>
+  <script src="flight-lab.js" defer></script>
+</head>
+<body>
+<svg hidden style="display:none" aria-hidden="true"><symbol id="Plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+<symbol id="Drone" viewBox="0 0 24 24"><path d="M10 10 7 7"/><path d="m10 14-3 3"/><path d="m14 10 3-3"/><path d="m14 14 3 3"/><path d="M14.205 4.139a4 4 0 1 1 5.439 5.863"/><path d="M19.637 14a4 4 0 1 1-5.432 5.868"/><path d="M4.367 10a4 4 0 1 1 5.438-5.862"/><path d="M9.795 19.862a4 4 0 1 1-5.429-5.873"/><rect x="10" y="8" width="4" height="8" rx="1"/></symbol>
+<symbol id="ShieldCheck" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="GraduationCap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="Landmark" viewBox="0 0 24 24"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></symbol>
+<symbol id="MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="Mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="Copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="Globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="Link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+<symbol id="BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="Quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+<symbol id="BriefcaseBusiness" viewBox="0 0 24 24"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="Medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></symbol>
+<symbol id="Trophy" viewBox="0 0 24 24"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></symbol>
+<symbol id="Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#about"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#Plane"/></svg></span>Disheng Zhao</a>
+    <div class="nav-tools">
+    <nav id="navigation">
+      <a href="#about"><span lang="zh">关于我</span><span lang="en">About</span></a>
+      <a href="#papers"><span lang="zh">论文与著作</span><span lang="en">Publications</span></a>
+      <a href="#software"><span lang="zh">软件著作权</span><span lang="en">Software</span></a>
+      <a href="#projects"><span lang="zh">科研项目</span><span lang="en">Projects</span></a>
+      <a href="#experience"><span lang="zh">教育与实践</span><span lang="en">Experience</span></a>
+      <a href="#visits" hidden><span lang="zh">学术交流</span><span lang="en">Visits</span></a>
+      <a href="#honors"><span lang="zh">荣誉奖励</span><span lang="en">Honors</span></a>
+    </nav>
+    <button id="language" aria-label="Switch to English"><svg class="icon" aria-hidden="true"><use href="#Globe"/></svg><span lang="zh">EN</span><span lang="en">中文</span></button>
+    <button id="menu" aria-label="导航 / Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#Menu"/></svg></button>
+    </div>
+  </div>
+</header>
+  <section class="night-hero" id="about" aria-labelledby="hero-title">
+    <div class="night-art">
+      <img src="assets/background.png" width="2172" height="724" alt="" fetchpriority="high">
+    </div>
+    <div class="wrap hero-brief">
+      <div class="identity">
+        <img class="portrait" src="assets/disheng-zhao.jpg" width="164" height="180" alt="赵棣圣 Disheng Zhao">
+        <div>
+          <div class="hero-names">
+            <h1 id="hero-title"><span lang="zh">赵棣圣</span><span lang="en">Disheng Zhao</span></h1>
+            <p class="hero-also"><span lang="zh">Disheng Zhao</span><span lang="en">赵棣圣</span></p>
+          </div>
+          <p class="role"><span lang="zh">航空工程硕士研究生</span><span lang="en">M.Eng. student in Aeronautical Engineering</span></p>
+          <p class="hero-focus"><span lang="zh">飞行器设计与自主飞行</span><span lang="en">Aircraft Design &amp; Autonomous Flight</span></p>
+        </div>
+      </div>
+      <div class="contact">
+        <div><span class="contact-icon contact-school" aria-hidden="true"><svg class="icon"><use href="#Landmark"/></svg></span><a href="https://www.cauc.edu.cn/"><span lang="zh">中国民航大学 · 航空工程学院</span><span lang="en">College of Aeronautical Engineering, CAUC</span></a></div>
+        <div><span class="contact-icon contact-location" aria-hidden="true"><svg class="icon"><use href="#MapPin"/></svg></span><span lang="zh">中国，天津</span><span lang="en">Tianjin, China</span></div>
+        <div><span class="contact-icon contact-mail" aria-hidden="true"><svg class="icon"><use href="#Mail"/></svg></span><a id="email" href="mailto:2025012155@cauc.edu.cn">2025012155@cauc.edu.cn</a><button id="copy" aria-label="复制邮箱 / Copy email" title="复制邮箱 / Copy email"><svg class="icon" aria-hidden="true"><use href="#Copy"/></svg></button></div>
+        <div><img class="orcid-icon" src="assets/orcid-id.gif" width="16" height="16" alt=""><a href="https://orcid.org/0009-0004-0747-0731">ORCID 0009-0004-0747-0731</a></div>
+      </div>
+    </div>
+  </section>
+<div class="wrap layout">
+  <main>
+    <section class="overview">
+      <div class="intro">
+        <div>
+          <h2><span lang="zh">关于我 <small>About Me</small></span><span lang="en">About Me</span></h2>
+          <p><span lang="zh">我是赵棣圣，中国民航大学航空工程学院 2025 级硕士研究生。我的导师是科技创新研究院的<a href="https://www.cauc.edu.cn/kgxy/info/1051/2003.htm">罗锦发教授</a>，副导师是航空工程学院院长<a href="https://www.cauc.edu.cn/hkgcxy2021/info/1274/4032.htm">丁坤英教授</a>。</span><span lang="en">I’m Disheng Zhao. I began my master’s in Aeronautical Engineering at the Civil Aviation University of China in 2025. My advisor is <a href="https://www.cauc.edu.cn/kgxy/info/1051/2003.htm">Prof. Kin Huat Low</a> of the Research Institute of Science and Technology Innovation. My co-advisor is <a href="https://www.cauc.edu.cn/hkgcxy2021/info/1274/4032.htm">Prof. Kunying Ding</a>, Dean of the College of Aeronautical Engineering.</span></p>
+          <p><span lang="zh">我的研究兴趣包括电动垂直起降飞行器（eVTOL）的飞行动力学与轨迹预测、无人机自主飞行与多机避碰，以及航空系统的可靠性与安全。</span><span lang="en">My research interests include flight dynamics and trajectory prediction for electric vertical takeoff and landing (eVTOL) aircraft, autonomous flight and collision avoidance for multiple UAVs, and aviation system reliability and safety.</span></p>
+        </div>
+      </div>
+      <div class="overview-topics">
+        <h3 class="interest-title"><span lang="zh">研究方向</span><span lang="en">Research Interests</span></h3>
+        <div class="interests">
+          <div><svg class="icon" aria-hidden="true"><use href="#Plane"/></svg><span lang="zh">新构型飞行器设计与控制</span><span lang="en">Design and control of novel aircraft</span></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#Drone"/></svg><span lang="zh">无人自主飞行</span><span lang="en">Autonomous flight</span></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#ShieldCheck"/></svg><span lang="zh">航空系统可靠性与安全</span><span lang="en">Aviation system reliability and safety</span></div>
+        </div>
+        <h3 class="skills-title"><span lang="zh">技术栈</span><span lang="en">Technical Expertise</span></h3>
+        <ul class="skills">
+          <li><span class="badge-key">eVTOL</span> <span class="badge-detail"><span lang="zh">过渡飞行动力学</span><span lang="en">Transition Dynamics</span></span></li>
+          <li><span class="badge-key">PINN</span> <span class="badge-detail"><span lang="zh">概率轨迹预测</span><span lang="en">Probabilistic Forecasting</span></span></li>
+          <li><span class="badge-key"><span lang="zh">多无人机</span><span lang="en">Multi-UAV</span></span> <span class="badge-detail"><span lang="zh">指令级避碰</span><span lang="en">Command-Level Collision Avoidance</span></span></li>
+          <li><span class="badge-key">ESC</span> <span class="badge-detail"><span lang="zh">温度感知可靠性评估</span><span lang="en">Temperature-Informed Reliability Assessment</span></span></li>
+          <li><span class="badge-key">Edge AI</span> <span class="badge-detail"><span lang="zh">视觉模型部署</span><span lang="en">Embedded Vision Model Deployment</span></span></li>
+        </ul>
+      </div>
+    </section>
+    <section id="flight-lab" class="flight-lab" aria-labelledby="lab-title">
+      <div class="lab-heading">
+        <h2 id="lab-title"><svg class="icon" aria-hidden="true"><use href="#Plane"/></svg><span lang="zh">飞行研究台 <small>Flight Lab</small></span><span lang="en">Flight Lab</span></h2>
+        <span class="lab-kind"><span lang="zh">概念演示</span><span lang="en">Concept visualization</span></span>
+      </div>
+      <div class="lab-layout">
+        <article id="lab-uam" class="lab-card" aria-labelledby="lab-uam-label">
+          <h3 id="lab-uam-label"><span lang="zh">未来 UAM 运行</span><span lang="en">Future UAM Operations</span></h3>
+          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-uam.webp" src="assets/flight-lab-uam.mp4" aria-labelledby="lab-uam-label" aria-describedby="lab-uam-legend"></video>
+          <ul id="lab-uam-legend" class="lab-legend">
+            <li class="legend-cyan"><span lang="zh">起降场接驳航线</span><span lang="en">Vertiport-to-vertiport route</span></li>
+            <li class="legend-mint"><span lang="zh">城市支线</span><span lang="en">Local feeder route</span></li>
+            <li class="legend-violet"><span lang="zh">跨区航线</span><span lang="en">Interdistrict route</span></li>
+          </ul>
+        </article>
+        <article id="lab-layers" class="lab-card" aria-labelledby="lab-layers-label">
+          <h3 id="lab-layers-label"><span lang="zh">城市分层空域</span><span lang="en">Layered Urban Airspace</span></h3>
+          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-layers.webp" src="assets/flight-lab-layers.mp4" aria-labelledby="lab-layers-label" aria-describedby="lab-layers-legend"></video>
+          <ul id="lab-layers-legend" class="lab-legend">
+            <li class="legend-violet"><b>L3</b><span lang="zh">跨区干线</span><span lang="en">Interdistrict corridor</span></li>
+            <li class="legend-cyan"><b>L2</b><span lang="zh">城市走廊</span><span lang="en">Urban corridor</span></li>
+            <li class="legend-mint"><b>L1</b><span lang="zh">起降接入</span><span lang="en">Vertiport access</span></li>
+            <li class="legend-amber"><b>B</b><span lang="zh">进场</span><span lang="en">Arrival</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <section id="papers">
+      <div class="heading">
+        <h2><span lang="zh">论文与著作 <small>Publications</small></span><span lang="en">Publications</span></h2>
+        <div class="filters" role="group" aria-label="筛选成果 / Filter publications">
+          <button data-type="all" aria-pressed="true"><span lang="zh">全部</span><span lang="en">All</span></button>
+          <button data-type="conference" aria-pressed="false"><span lang="zh">会议</span><span lang="en">Conference</span></button>
+          <button data-type="submitted" aria-pressed="false"><span lang="zh">在投</span><span lang="en">Submitted</span></button>
+          <button data-type="chapter" aria-pressed="false"><span lang="zh">著作</span><span lang="en">Chapters</span></button>
+        </div>
+      </div>
+      <article class="paper featured" data-type="conference">
+        <button class="figure-zoom" type="button" data-full="assets/probabilistic-trajectory-prediction-full.webp" aria-labelledby="scitech-paper-title" aria-haspopup="dialog" aria-controls="figure-dialog">
+          <img class="paper-figure" src="assets/probabilistic-trajectory-prediction.webp" alt="Physics-informed trajectory prediction model" width="1200" height="626">
+        </button>
+        <div>
+          <div class="venue">AIAA SciTech 2027 Forum <span class="status accepted"><span lang="zh">已录用</span><span lang="en">Accepted</span></span></div>
+          <h3 id="scitech-paper-title">Probabilistic-Trajectory Prediction of Lift+Cruise eVTOL Aircraft Using a Physics-Informed Neural Network</h3>
+          <p><strong>Disheng Zhao</strong>, Ziyan Chen, Yuchen Liu, Meiru Liu, Kin Huat Low</p>
+          <div class="actions">
+            <button type="button" data-cite aria-haspopup="dialog" aria-controls="bibtex-dialog"><svg class="icon" aria-hidden="true"><use href="#Quote"/></svg> BibTeX</button>
+          </div>
+          <template class="bibtex">@inproceedings{zhao2027probabilistic,
+  author = {Zhao, Disheng and Chen, Ziyan and Liu, Yuchen and Liu, Meiru and Low, Kin Huat},
+  title = {Probabilistic-Trajectory Prediction of {Lift+Cruise eVTOL} Aircraft Using a Physics-Informed Neural Network},
+  booktitle = {AIAA SciTech 2027 Forum},
+  year = {2027},
+  note = {Accepted}
+}</template>
+        </div>
+      </article>
+      <article class="paper" data-type="conference">
+        <button class="figure-zoom" type="button" aria-labelledby="aviation-paper-title" aria-haspopup="dialog" aria-controls="figure-dialog">
+          <img src="assets/separation.webp" alt="" width="440" height="292">
+        </button>
+        <div>
+          <div class="venue">AIAA AVIATION 2026 Forum <span class="status accepted"><span lang="zh">已录用</span><span lang="en">Accepted</span></span></div>
+          <h3 id="aviation-paper-title"><a href="https://doi.org/10.2514/6.2026-4077">A Preliminary Framework for UAV Separation Minima and Tactical Thresholds</a></h3>
+          <p>Ziyan Chen, Xinlong Xiao, Minhao Liu, <strong>Disheng Zhao</strong>, Kin Huat Low</p>
+          <div class="actions">
+            <a href="https://doi.org/10.2514/6.2026-4077"><svg class="icon" aria-hidden="true"><use href="#Link"/></svg> DOI<span class="print"> 10.2514/6.2026-4077</span></a>
+            <button type="button" data-cite aria-haspopup="dialog" aria-controls="bibtex-dialog"><svg class="icon" aria-hidden="true"><use href="#Quote"/></svg> BibTeX</button>
+          </div>
+          <template class="bibtex">@inproceedings{chen2026separation,
+  author = {Chen, Ziyan and Xiao, Xinlong and Liu, Minhao and Zhao, Disheng and Low, Kin Huat},
+  title = {A Preliminary Framework for {UAV} Separation Minima and Tactical Thresholds},
+  booktitle = {AIAA AVIATION 2026 Forum},
+  year = {2026},
+  doi = {10.2514/6.2026-4077}
+}</template>
+        </div>
+      </article>
+      <article class="paper" data-type="submitted">
+        <button class="figure-zoom" type="button" data-full="assets/pase-full.webp" aria-labelledby="pase-paper-title" aria-haspopup="dialog" aria-controls="figure-dialog">
+          <img class="paper-figure" src="assets/pase.webp" alt="PASE framework diagram" width="1200" height="766" loading="lazy">
+        </button>
+        <div>
+          <div class="venue">International Journal of Aeronautical &amp; Space Sciences <span class="status"><span lang="zh">在投</span><span lang="en">Submitted</span></span></div>
+          <h3 id="pase-paper-title">PASE: Predictive Acceptability Screening and Execution for Command-level Collision Avoidance in Multi-UAV Systems</h3>
+          <p>Yanpeng Zhao, Ziyan Chen, <strong>Disheng Zhao</strong>, Kin Huat Low</p>
+        </div>
+      </article>
+      <article class="paper" data-type="submitted">
+        <button class="figure-zoom" type="button" aria-labelledby="controller-paper-title" aria-haspopup="dialog" aria-controls="figure-dialog">
+          <img class="paper-figure" src="assets/controller.webp" alt="" width="1000" height="745" loading="lazy">
+        </button>
+        <div>
+          <div class="venue">Quality and Reliability Engineering International <span class="status"><span lang="zh">在投</span><span lang="en">Submitted</span></span></div>
+          <h3 id="controller-paper-title">Temperature-Informed Reliability Assessment of Electronic Speed Controllers for Multirotor UAVs</h3>
+          <p><strong>Disheng Zhao</strong>, Meiru Liu, Yanpeng Zhao, Kin Huat Low</p>
+          <p class="paper-summary"><span lang="zh">利用温度信息评估多旋翼无人机电子调速器的可靠性。</span><span lang="en">Assessing the reliability of electronic speed controllers in multirotor drones using temperature data.</span></p>
+        </div>
+      </article>
+      <article class="paper" data-type="chapter">
+        <button class="figure-zoom" type="button" aria-labelledby="chapter-title" aria-haspopup="dialog" aria-controls="figure-dialog">
+          <img src="assets/chapter-4.webp" alt="" width="900" height="600" loading="lazy">
+        </button>
+        <div>
+          <div class="venue">Springer · <cite>Handbook of Urban Air Mobility and Drone Integration</cite> <span class="status accepted"><span lang="zh">已录用</span><span lang="en">Accepted</span></span></div>
+          <h3 id="chapter-title">Chapter 4: UAV/eVTOL Configurations, Propulsion, and Battery Systems</h3>
+          <p><strong>Disheng Zhao</strong>, Kin Huat Low</p>
+        </div>
+      </article>
+    </section>
+    <section id="software">
+      <h2><span lang="zh">软件著作权 <small>Software Copyrights</small></span><span lang="en">Software Copyrights</span></h2>
+      <article class="registration">
+        <img class="certificate" src="assets/2026SR1209476.webp" alt="" loading="lazy" draggable="false" width="100" height="135">
+        <div>
+          <h3><span lang="zh">基于移动端的民航飞机隔离销数字化管理与检测平台</span><span lang="en">Mobile platform for tracking and inspecting civil aircraft safety pins</span> <small>V1.0</small></h3>
+          <p><span class="reg-date"><span lang="zh">登记日期</span><span lang="en">Registered</span> <time datetime="2026-11-19">2026.11.19</time></span> <span><span lang="zh">登记号</span><span lang="en">Reg. no.</span> 2026SR1209476</span> <span><span lang="zh">著作权人　中国民航大学</span><span lang="en">Copyright holder · Civil Aviation University of China</span></span></p>
+        </div>
+      </article>
+      <article class="registration">
+        <img class="certificate" src="assets/2025SR1664205.webp" alt="" loading="lazy" draggable="false" width="100" height="135">
+        <div>
+          <h3><span lang="zh">飞机起落架隔离销智能监控系统</span><span lang="en">Aircraft landing gear safety pin monitoring system</span> <small>V1.0</small></h3>
+          <p><span class="reg-date"><span lang="zh">登记日期</span><span lang="en">Registered</span> <time datetime="2025-09-01">2025.09.01</time></span> <span><span lang="zh">登记号</span><span lang="en">Reg. no.</span> 2025SR1664205</span> <span><span lang="zh">著作权人　天津中德应用技术大学</span><span lang="en">Copyright holder · Tianjin Sino-German University of Applied Sciences</span></span></p>
+        </div>
+      </article>
+      <article class="registration">
+        <img class="certificate" src="assets/2025SR1359717.webp" alt="" loading="lazy" draggable="false" width="100" height="135">
+        <div>
+          <h3><span lang="zh">航材库存管理软件</span><span lang="en">Aircraft parts inventory management software</span> <small>V1.0</small></h3>
+          <p><span class="reg-date"><span lang="zh">登记日期</span><span lang="en">Registered</span> <time datetime="2025-07-25">2025.07.25</time></span> <span><span lang="zh">登记号</span><span lang="en">Reg. no.</span> 2025SR1359717</span> <span><span lang="zh">著作权人　赵棣圣</span><span lang="en">Copyright holder · Disheng Zhao</span></span></p>
+        </div>
+      </article>
+    </section>
+    <section id="projects">
+      <h2><span lang="zh">科研项目 <small>Projects</small></span><span lang="en">Projects</span></h2>
+      <article class="row project-with-image"><div class="date">2024</div>
+        <div><h3><span lang="zh">飞机起落架隔离销智能监控设备</span><span lang="en">Landing gear safety pin monitoring</span></h3>
+        <p><span lang="zh">牵头开发用于地面检查的隔离销监控系统，负责图像采集、模型训练与优化，以及嵌入式部署。系统可实时判断起落架隔离销是否在位，检测准确率达 95% 以上。项目获评优秀结题。</span><span lang="en">I led the development of a vision system to check landing gear safety pins during ground inspections. I collected images, trained and optimized the model, and deployed it on an embedded device. The system detected pin status in real time with at least 95% accuracy. The project received an outstanding rating at its final review.</span></p></div>
+        <img class="project-image" src="assets/project-2024.webp" alt="2024 飞机起落架隔离销智能监控项目海报 / Landing gear safety pin monitoring poster" width="450" height="742" loading="lazy">
+      </article>
+      <article class="row"><div class="date">2023</div>
+        <div><h3><span lang="zh">基于 Arduino 的机务随行工具车</span><span lang="en">Arduino Tool Cart for Aircraft Maintenance</span></h3>
+        <p><span lang="zh">面向飞机维修现场的工具转运与归位核查，带队开发以 Arduino 为主控的随行工具车原型。OpenMV 视觉模块识别并跟踪 AprilTag，为工具车自动跟随提供目标信息。压力传感器用于检测工具是否归位，辅助维修人员在作业结束后清点工具。</span><span lang="en">I led the development of an Arduino-controlled prototype to help aircraft maintenance teams transport and track their tools. An OpenMV camera tracked an AprilTag so the cart could follow a technician. Pressure sensors detected whether tools had been returned and supported tool checks after maintenance.</span></p></div>
+      </article>
+      <article class="row project-with-image"><div class="date">2022</div>
+        <div><h3><span lang="zh">退役飞机部件回收与再利用</span><span lang="en">Retired Aircraft Component Recovery and Reuse</span></h3>
+        <p><span lang="zh">围绕退役飞机的资产处置与资源再利用，负责收集和梳理飞机及部件资料，参与比较整机处置方案及各方案所需的前期准备。针对低残值部件，提出再利用建议，为团队制定处置与价值回收方案提供参考。</span><span lang="en">I compiled records on retired aircraft and their components and helped compare options for whole-aircraft disposal, including the preparations each would require. I also proposed ways to reuse components with low residual value, informing the team’s recommendations on disposal and value recovery.</span></p></div>
+        <img class="project-image project-image-landscape" src="assets/project-2022.jpg" alt="2022 年退役飞机部件回收与再利用项目配图 / Retired aircraft component recovery and reuse project image" width="1133" height="642" loading="lazy">
+      </article>
+    </section>
+    <section id="experience">
+      <h2><span lang="zh">教育与实践 <small>Education & Experience</small></span><span lang="en">Education & Experience</span></h2>
+      <h3 class="sub"><svg class="icon" aria-hidden="true"><use href="#GraduationCap"/></svg><span lang="zh">教育背景</span><span lang="en">Education</span></h3>
+      <article class="row"><div class="date"><span lang="zh">2025 至今</span><span lang="en">2025–present</span></div>
+        <div><h3><span lang="zh">中国民航大学</span><span lang="en">Civil Aviation University of China</span></h3>
+        <p><span lang="zh">航空工程专业飞行器设计方向</span><span lang="en">M.Eng. in Aeronautical Engineering (Aircraft Design)</span></p></div>
+      </article>
+      <article class="row"><div class="date">2023–2025</div>
+        <div><h3><span lang="zh">天津中德应用技术大学</span><span lang="en">Tianjin Sino-German University of Applied Sciences</span></h3>
+        <p><span lang="zh">飞行器制造工程</span><span lang="en">B.Eng. in Aircraft Manufacturing Engineering</span></p></div>
+      </article>
+      <article class="row"><div class="date">2020–2023</div>
+        <div><h3><span lang="zh">中国民航大学</span><span lang="en">Civil Aviation University of China</span></h3>
+        <p><span lang="zh">飞机电子设备维修</span><span lang="en">Aircraft Avionics Maintenance</span></p></div>
+      </article>
+      <h3 class="sub"><svg class="icon" aria-hidden="true"><use href="#BriefcaseBusiness"/></svg><span lang="zh">实习经历</span><span lang="en">Internships</span></h3>
+      <article class="row"><div class="date"><span lang="zh">2025.06–08</span><span lang="en">Jun–Aug 2025</span></div>
+        <div><h3><span lang="zh">西部航空 · 无人机飞行培训教员</span><span lang="en">West Air · Drone flight instructor</span></h3>
+        <p><span lang="zh">负责无人机理论教学和实操训练，指导学员备战第九届全国青少年无人机大赛，所指导学员均获全国奖项。</span><span lang="en">I taught UAV theory and practical flight skills and coached students for the 9th National Youth Drone Competition. Every student on our team received a national award.</span></p></div>
+      </article>
+      <article class="row"><div class="date"><span lang="zh">2023.04–05</span><span lang="en">Apr–May 2023</span></div>
+        <div><h3><span lang="zh">咸亨国际航空自动化有限公司 · 无人机教员</span><span lang="en">Xianheng International Aviation Automation · Drone instructor</span></h3>
+        <p><span lang="zh">使用无人机采集输电线路点云并开展建模，为国网衢州供电公司提供无人机应用技术支持和操作培训。</span><span lang="en">I collected point-cloud data from power transmission lines and built models from the survey data. I also provided UAV technical support and operator training for State Grid staff in Quzhou.</span></p></div>
+      </article>
+    </section>
+    <section id="visits" hidden>
+      <h2><span lang="zh">会议与高校访问 <small>Conferences & University Visits</small></span><span lang="en">Conferences & University Visits</span></h2>
+      <div class="timeline">
+        <!-- 按时间倒序添加记录，有记录后自动显示栏目和导航。
+        <article class="row">
+          <time class="date" datetime="YYYY-MM">YYYY.MM</time>
+          <div>
+            <h3><span lang="zh">会议或学校名称</span><span lang="en">Conference or university</span></h3>
+            <p><span lang="zh">地点及交流内容</span><span lang="en">Location and purpose of the visit</span></p>
+          </div>
+        </article>
+        -->
+      </div>
+    </section>
+    <section id="honors">
+      <h2><span lang="zh">荣誉奖励 <small>Honors & Awards</small></span><span lang="en">Honors & Awards</span></h2>
+      <ul>
+        <li><span class="date">2025</span><span lang="zh">第五届全国新工科本科生毕业设计大赛</span><span lang="en">5th National Undergraduate Capstone Design Competition in Emerging Engineering</span><b><span lang="zh">全国二等奖</span><span lang="en">Second Prize (National)</span></b></li>
+        <li><span class="date">2025</span><span lang="zh">第九届全国青少年无人机大赛</span><span lang="en">9th National Youth Drone Competition</span><b><span lang="zh">优秀指导老师</span><span lang="en">Outstanding Instructor</span></b></li>
+        <li><span class="date">2022</span><span lang="zh">全国大学生电子设计竞赛</span><span lang="en">National Undergraduate Electronics Design Contest</span><b><span lang="zh">天津市一等奖</span><span lang="en">First Prize (Tianjin)</span></b></li>
+        <li><span class="date">2022</span><span lang="zh">“互联网+”大学生创新训练项目</span><span lang="en">Internet+ Student Innovation Project</span><b><span lang="zh">天津市金奖</span><span lang="en">Gold Award (Tianjin)</span></b></li>
+      </ul>
+      <p class="scholar"><svg class="icon" aria-hidden="true"><use href="#Medal"/></svg><span lang="zh">国家励志奖学金、人民奖学金、优秀学生奖学金、优秀学生干部、优秀大学生</span><span lang="en">National Encouragement Scholarship, People’s Scholarship, Outstanding Student Scholarship, Outstanding Student Leader, and Outstanding University Student</span></p>
+    </section>
+    <footer>
+      <span>© 2026 Disheng Zhao</span>
+      <div class="footer-links">
+        <a id="cv-download" href="assets/Disheng-Zhao-zh.pdf" download><span lang="zh">简历 PDF</span><span lang="en">CV PDF</span></a>
+        <a href="#about"><span lang="zh">返回顶部</span><span lang="en">Back to top</span></a>
+      </div>
+    </footer>
+  </main>
+</div>
+<dialog id="bibtex-dialog" aria-labelledby="bibtitle">
+  <div class="heading"><h3 id="bibtitle">BibTeX</h3><form method="dialog"><button aria-label="关闭 / Close"><svg class="icon" aria-hidden="true"><use href="#X"/></svg></button></form></div>
+  <pre id="bibtex-text"></pre>
+  <button id="copy-bib"><svg class="icon" aria-hidden="true"><use href="#Copy"/></svg><span lang="zh">复制引用</span><span lang="en">Copy citation</span></button>
+</dialog>
+<dialog id="figure-dialog" aria-labelledby="figure-title">
+  <div class="heading">
+    <h3 id="figure-title"></h3>
+    <form method="dialog"><button type="submit" aria-label="关闭 / Close" autofocus><svg class="icon" aria-hidden="true"><use href="#X"/></svg></button></form>
+  </div>
+  <div id="figure-view" tabindex="0" role="region" aria-labelledby="figure-title"><img alt=""></div>
+  <div class="figure-controls">
+    <button id="figure-scale" type="button" aria-pressed="false" aria-controls="figure-view"><span lang="zh">原始尺寸</span><span lang="en">Actual size</span></button>
+  </div>
+</dialog>
+<output role="status"></output>
+</body>
+</html>
