@@ -36,7 +36,7 @@
 </svg>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#about"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#Plane"/></svg></span>Disheng Zhao</a>
+    <a class="brand" href="#about"><span class="brand-mark" aria-hidden="true"></span>Disheng Zhao</a>
     <div class="nav-tools">
     <nav id="navigation">
       <a href="#about"><span lang="zh">关于我</span><span lang="en">About</span></a>
@@ -60,10 +60,8 @@
       <div class="identity">
         <img class="portrait" src="assets/disheng-zhao.jpg" width="164" height="180" alt="赵棣圣 Disheng Zhao">
         <div>
-          <div class="hero-names">
-            <h1 id="hero-title"><span lang="zh">赵棣圣</span><span lang="en">Disheng Zhao</span></h1>
-            <p class="hero-also"><span lang="zh">Disheng Zhao</span><span lang="en">赵棣圣</span></p>
-          </div>
+          <h1 id="hero-title"><span lang="zh">赵棣圣</span><span lang="en">Disheng Zhao</span></h1>
+          <p class="hero-also"><span lang="zh">Disheng Zhao</span><span lang="en">赵棣圣</span></p>
           <p class="role"><span lang="zh">航空工程硕士研究生</span><span lang="en">M.Eng. student in Aeronautical Engineering</span></p>
           <p class="hero-focus"><span lang="zh">飞行器设计与自主飞行</span><span lang="en">Aircraft Design &amp; Autonomous Flight</span></p>
         </div>
@@ -106,28 +104,14 @@
     <section id="flight-lab" class="flight-lab" aria-labelledby="lab-title">
       <div class="lab-heading">
         <h2 id="lab-title"><svg class="icon" aria-hidden="true"><use href="#Plane"/></svg><span lang="zh">飞行研究台 <small>Flight Lab</small></span><span lang="en">Flight Lab</span></h2>
-        <span class="lab-kind"><span lang="zh">概念演示</span><span lang="en">Concept visualization</span></span>
       </div>
       <div class="lab-layout">
-        <article id="lab-uam" class="lab-card" aria-labelledby="lab-uam-label">
-          <h3 id="lab-uam-label"><span lang="zh">未来 UAM 运行</span><span lang="en">Future UAM Operations</span></h3>
-          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-uam.webp" src="assets/flight-lab-uam.mp4" aria-labelledby="lab-uam-label" aria-describedby="lab-uam-legend"></video>
-          <ul id="lab-uam-legend" class="lab-legend">
-            <li class="legend-cyan"><span lang="zh">起降场接驳航线</span><span lang="en">Vertiport-to-vertiport route</span></li>
-            <li class="legend-mint"><span lang="zh">城市支线</span><span lang="en">Local feeder route</span></li>
-            <li class="legend-violet"><span lang="zh">跨区航线</span><span lang="en">Interdistrict route</span></li>
-          </ul>
-        </article>
-        <article id="lab-layers" class="lab-card" aria-labelledby="lab-layers-label">
-          <h3 id="lab-layers-label"><span lang="zh">城市分层空域</span><span lang="en">Layered Urban Airspace</span></h3>
-          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-layers.webp" src="assets/flight-lab-layers.mp4" aria-labelledby="lab-layers-label" aria-describedby="lab-layers-legend"></video>
-          <ul id="lab-layers-legend" class="lab-legend">
-            <li class="legend-violet"><b>L3</b><span lang="zh">跨区干线</span><span lang="en">Interdistrict corridor</span></li>
-            <li class="legend-cyan"><b>L2</b><span lang="zh">城市走廊</span><span lang="en">Urban corridor</span></li>
-            <li class="legend-mint"><b>L1</b><span lang="zh">起降接入</span><span lang="en">Vertiport access</span></li>
-            <li class="legend-amber"><b>B</b><span lang="zh">进场</span><span lang="en">Arrival</span></li>
-          </ul>
-        </article>
+        <div id="lab-uam" class="lab-card">
+          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-uam.webp" src="assets/flight-lab-uam.mp4" aria-label="屋顶起降与航路运行 / Rooftop flights and corridors"></video>
+        </div>
+        <div id="lab-layers" class="lab-card">
+          <video class="lab-screen" width="1280" height="896" muted playsinline preload="none" poster="assets/flight-lab-layers.webp" src="assets/flight-lab-layers.mp4" aria-label="航层切换与进场 / Airspace transitions and approach"></video>
+        </div>
       </div>
     </section>
     <section id="papers">

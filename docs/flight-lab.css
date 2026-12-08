@@ -13,10 +13,6 @@
     content: "";
   }
 
-  .interests > div > span {
-    text-wrap: balance;
-  }
-
   .flight-lab {
     min-width: 0;
     margin: 22px 0 0;
@@ -27,11 +23,6 @@
   }
 
   .lab-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 4px 12px;
     margin-bottom: 12px;
   }
 
@@ -50,11 +41,6 @@
     color: #9db7ce;
   }
 
-  .lab-kind {
-    color: #a7bcd1;
-    font-size: .79rem;
-  }
-
   .lab-layout {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 318px), 1fr));
@@ -62,37 +48,16 @@
   }
 
   .lab-card {
-    --lab-accent: #80e4ef;
-    display: grid;
-    grid-template-rows: auto auto 1fr;
-    gap: 9px;
     min-width: 0;
-    padding: 12px;
+    padding: 8px;
     border: 1px solid #344e65;
     border-radius: 7px;
     background: linear-gradient(151deg, #142339, #101b2c 80%);
   }
 
   #lab-layers {
-    --lab-accent: #edb6f4;
     border-color: #48415e;
     background: linear-gradient(151deg, #222035, #131b2c 80%);
-  }
-
-  .lab-card h3 {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #e6f4ff;
-    font-size: 1rem;
-    line-height: 1.4;
-  }
-
-  .lab-card h3::before {
-    flex: 0 0 3px;
-    height: .85em;
-    background: var(--lab-accent);
-    content: "";
   }
 
   .lab-screen {
@@ -105,43 +70,6 @@
     background: #081322;
     object-fit: contain;
   }
-
-  .lab-legend {
-    display: flex;
-    flex-wrap: wrap;
-    align-content: start;
-    gap: 5px 14px;
-    border-top: 1px solid #56708d48;
-    padding: 8px 0 0;
-    list-style: none;
-    font-size: .77rem;
-    line-height: 1.45;
-  }
-
-  .lab-legend li {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 0;
-    border: 0;
-  }
-
-  .lab-legend li::before {
-    flex: 0 0 13px;
-    height: 2px;
-    background: var(--legend-color);
-    content: "";
-  }
-
-  .lab-legend b {
-    color: var(--legend-color);
-    font: 600 .77rem/1.4 var(--instrument);
-  }
-
-  .legend-cyan { --legend-color: #6ef4ff; }
-  .legend-mint { --legend-color: #88f4bc; }
-  .legend-violet { --legend-color: #f5a4ff; }
-  .legend-amber { --legend-color: #ffd691; }
 
   .paper {
     position: relative;
